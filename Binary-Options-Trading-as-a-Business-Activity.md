@@ -11,7 +11,7 @@ Now that we have enumerated the similarities, we can show why it's really hard t
 
 How much can I earn with the binary options trading?
 
-Replace the words and you will get the question: How much can I earn by business activity? Now is probably all already clear how to answer it. The possibilities are almost unlimited, and of course can be difficult to quantify, because they are derived from our corporate style, the frequency of the local businesses and the success. As profits from binary options<a href="http://www.binaryoptionsthatsuck.com/types-of-binary-options-a-straightforward-explanation/"> trading may look, we have already shown. And then there is of course dependent on the amount of investment in individual businesses.
+Replace the words and you will get the question: How much can I earn by business activity? Now is probably all already clear how to answer it. The possibilities are almost unlimited, and of course can be difficult to quantify, because they are derived from our corporate style, the frequency of the local businesses and the success. As profits from <a href="http://www.binaryoptionsthatsuck.com/types-of-binary-options-a-straightforward-explanation/">binary options</a> trading may look, we have already shown. And then there is of course dependent on the amount of investment in individual businesses.
 
 Binary options trading
 
